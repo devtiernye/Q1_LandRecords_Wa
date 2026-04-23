@@ -1,0 +1,1 @@
+var json_WaMunicipal_1 = {"type":"FeatureCollection","name":"WaMunicipal_1","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"district":"Wa Municipal"},"geometry":{"type":"MultiPolygon","coordinates":[[[[-2.625,9.935],[-2.625,10.185],[-2.375,10.185],[-2.375,9.935],[-2.625,9.935]]]]}}]}
